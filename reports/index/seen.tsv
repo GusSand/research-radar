@@ -871,34 +871,34 @@ arxiv_id	first_date	first_file	appearances	title
 2611.30533	2026-11-24	reports/daily/2026-11-24.md	1	CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models
 2611.30583	2026-11-24	reports/daily/2026-11-24.md	1	Interrogation Protocols for AI Control
 2611.30624	2026-11-24	reports/daily/2026-11-24.md	1	Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents
-2611.30672	2026-11-24	reports/daily/2026-11-24.md	1	Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning
+2611.30672	2026-11-24	reports/daily/2026-11-24.md	2	Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning
 2611.30939	2026-11-24	reports/daily/2026-11-24.md	1	Beyond Patching: Consistent Circuit Discovery via Gradient Spectral Analysis
 2611.31010	2026-11-24	reports/daily/2026-11-24.md	1	Airlock: Robust Sandboxing and Governance of Rogue Agents
-2611.31015	2026-11-24	reports/daily/2026-11-24.md	1	Can Latent Reasoning Drive LLM Outputs Without a Trace?
+2611.31015	2026-11-24	reports/daily/2026-11-24.md	2	Can Latent Reasoning Drive LLM Outputs Without a Trace?
 2611.31228	2026-11-24	reports/daily/2026-11-24.md	1	Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ
 2611.30185	2026-11-25	reports/daily/2026-11-25.md	1	Causal Evidence for the Emergence and Spread of Reward Hacking in AI Agent Swarms
-2611.31271	2026-11-25	reports/daily/2026-11-25.md	1	Chain-of-Thought Is Not Explainability
+2611.31271	2026-11-25	reports/daily/2026-11-25.md	2	Chain-of-Thought Is Not Explainability
 2611.31338	2026-11-25	reports/daily/2026-11-25.md	1	Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests
-2611.31615	2026-11-25	reports/daily/2026-11-25.md	1	Eliciting sandbagged LLM capability via structural interventions on attention-head functional networks
+2611.31615	2026-11-25	reports/daily/2026-11-25.md	2	Eliciting sandbagged LLM capability via structural interventions on attention-head functional networks
 2611.31870	2026-11-25	reports/daily/2026-11-25.md	1	Subliminal Learning Crosses Modalities
 2611.32037	2026-11-25	reports/daily/2026-11-25.md	1	Online Environment Repair for Coding Agents
 2611.32143	2026-11-25	reports/daily/2026-11-25.md	1	Calibrated Reading of Latent Reasoning and Communication
-2611.32194	2026-11-25	reports/daily/2026-11-25.md	1	LLM Agent Authorization Across Context Compaction
+2611.32194	2026-11-25	reports/daily/2026-11-25.md	2	LLM Agent Authorization Across Context Compaction
 2611.32199	2026-11-25	reports/daily/2026-11-25.md	1	Steerable by Design: Conditional Pretraining for Robust Control of Language Models
 2611.32755	2026-11-25	reports/daily/2026-11-25.md	1	ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models
 2611.33385	2026-11-26	reports/daily/2026-11-26.md	1	Poisoning Self-Evolving Security Policies in LLM Agents
 2611.33519	2026-11-26	reports/daily/2026-11-26.md	1	PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles
 2611.33879	2026-11-26	reports/daily/2026-11-26.md	1	FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal
 2611.34188	2026-11-26	reports/daily/2026-11-26.md	1	MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance
-2611.34215	2026-11-26	reports/daily/2026-11-26.md	1	PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
-2611.34278	2026-11-26	reports/daily/2026-11-26.md	1	Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems
+2611.34215	2026-11-26	reports/daily/2026-11-26.md	2	PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
+2611.34278	2026-11-26	reports/daily/2026-11-26.md	2	Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems
 2611.34380	2026-11-26	reports/daily/2026-11-26.md	1	AgentLens: Graph-guided Security Auditing for LLM-based Agents
 2611.34758	2026-11-26	reports/daily/2026-11-26.md	1	Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection
 2611.34762	2026-11-26	reports/daily/2026-11-26.md	1	TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination
-2611.34934	2026-11-26	reports/daily/2026-11-26.md	1	Attack Policy Selection can Mislead Monitor Evaluators
+2611.34934	2026-11-26	reports/daily/2026-11-26.md	2	Attack Policy Selection can Mislead Monitor Evaluators
 2611.27424	2026-11-27	reports/daily/2026-11-27.md	1	Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization
 2611.29217	2026-11-27	reports/daily/2026-11-27.md	1	Persistent Jailbreak Backdoor Attack
-2611.29651	2026-11-27	reports/daily/2026-11-27.md	1	Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training
+2611.29651	2026-11-27	reports/daily/2026-11-27.md	2	Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training
 2611.33030	2026-11-27	reports/daily/2026-11-27.md	1	SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment
 2611.33470	2026-11-27	reports/daily/2026-11-27.md	1	Dynamic Reasoning in Next-Gen Detection and Response: LLM Triage, Reinforcement Tuning, and Adversarial Evasion
 2611.33605	2026-11-27	reports/daily/2026-11-27.md	1	The Detour Is the Danger: Preserving Security During LLM Agent Recovery
@@ -907,10 +907,10 @@ arxiv_id	first_date	first_file	appearances	title
 2611.34121	2026-11-27	reports/daily/2026-11-27.md	1	Unstable Action Boundaries in Lethal Drone Agents
 2611.34181	2026-11-27	reports/daily/2026-11-27.md	1	Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs
 2611.33182	2026-11-28	reports/daily/2026-11-28.md	1	Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders
-2611.33302	2026-11-28	reports/daily/2026-11-28.md	1	Two Timescales of Forgetting in Fine-tuning of Language Models
+2611.33302	2026-11-28	reports/daily/2026-11-28.md	2	Two Timescales of Forgetting in Fine-tuning of Language Models
 2611.33370	2026-11-28	reports/daily/2026-11-28.md	1	RegionAlign: Manipulating Parameter Layouts for Localized Fault Injection on LLMs and VLMs
 2611.33515	2026-11-28	reports/daily/2026-11-28.md	1	Evaluation and Restoration of Safety in Reasoning-Tuned LLMs
-2611.33525	2026-11-28	reports/daily/2026-11-28.md	1	Deletion You Can Check: Auditing LLM Unlearning
+2611.33525	2026-11-28	reports/daily/2026-11-28.md	2	Deletion You Can Check: Auditing LLM Unlearning
 2611.33640	2026-11-28	reports/daily/2026-11-28.md	1	Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering
 2611.33747	2026-11-28	reports/daily/2026-11-28.md	1	Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf
 2611.34275	2026-11-28	reports/daily/2026-11-28.md	1	LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees
@@ -918,9 +918,9 @@ arxiv_id	first_date	first_file	appearances	title
 2611.34770	2026-11-28	reports/daily/2026-11-28.md	1	Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense
 2611.33263	2026-11-29	reports/daily/2026-11-29.md	1	What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning
 2611.33304	2026-11-29	reports/daily/2026-11-29.md	1	The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation
-2611.33571	2026-11-29	reports/daily/2026-11-29.md	1	Trigger-Invariant Contrastive Unlearning for Backdoor Removal
-2611.33794	2026-11-29	reports/daily/2026-11-29.md	1	Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
-2611.33813	2026-11-29	reports/daily/2026-11-29.md	1	Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair
+2611.33571	2026-11-29	reports/daily/2026-11-29.md	2	Trigger-Invariant Contrastive Unlearning for Backdoor Removal
+2611.33794	2026-11-29	reports/daily/2026-11-29.md	2	Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
+2611.33813	2026-11-29	reports/daily/2026-11-29.md	2	Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair
 2611.34132	2026-11-29	reports/daily/2026-11-29.md	1	Agent-as-a-Verifier: From Scores to Evidence for General Verification
 2611.34505	2026-11-29	reports/daily/2026-11-29.md	1	Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs
 2611.34603	2026-11-29	reports/daily/2026-11-29.md	1	VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences
