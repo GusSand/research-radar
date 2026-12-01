@@ -1,0 +1,51 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="EASE: logit-space predictive posterior correction for LLM unlearning">
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- title -->
+  <text x="250" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#1a1a1a">EASE: Predictive Posterior Correction</text>
+  <!-- Left block: Full deployed model distribution -->
+  <rect x="20" y="38" width="140" height="130" rx="4" fill="#f5f5f5" stroke="#bbb" stroke-width="1"/>
+  <text x="90" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#444">Full deployed model</text>
+  <!-- bar: forget contribution (red) -->
+  <rect x="38" y="90" width="30" height="60" fill="#c0392b" opacity="0.8"/>
+  <text x="53" y="88" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#c0392b">forget</text>
+  <!-- bar: retain contribution (blue) -->
+  <rect x="82" y="110" width="30" height="40" fill="#2980b9" opacity="0.8"/>
+  <text x="97" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#2980b9">retain</text>
+  <!-- bar: other -->
+  <rect x="126" y="125" width="20" height="25" fill="#888" opacity="0.6"/>
+  <text x="136" y="123" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#666">other</text>
+  <line x1="30" y1="152" x2="150" y2="152" stroke="#999" stroke-width="1"/>
+  <!-- Middle: subtraction arrow -->
+  <text x="195" y="100" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#c0392b">−</text>
+  <text x="195" y="118" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#c0392b">estimate forget</text>
+  <text x="195" y="130" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#c0392b">contribution</text>
+  <line x1="165" y1="102" x2="230" y2="102" stroke="#c0392b" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <defs>
+    <marker id="arr1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#c0392b"/>
+    </marker>
+    <marker id="arr2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#27ae60"/>
+    </marker>
+  </defs>
+  <!-- Right block: Retain-only posterior -->
+  <rect x="240" y="38" width="140" height="130" rx="4" fill="#eefaf4" stroke="#27ae60" stroke-width="1.2"/>
+  <text x="310" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#1a6e3c">Retain-only posterior</text>
+  <text x="310" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1a6e3c">(forget evidence removed)</text>
+  <!-- only retain bar -->
+  <rect x="288" y="110" width="30" height="40" fill="#27ae60" opacity="0.8"/>
+  <text x="303" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1a6e3c">retain</text>
+  <rect x="332" y="125" width="20" height="25" fill="#888" opacity="0.6"/>
+  <line x1="258" y1="152" x2="368" y2="152" stroke="#999" stroke-width="1"/>
+  <!-- Result box -->
+  <rect x="400" y="60" width="85" height="80" rx="4" fill="#f0fdf4" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="442" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="#1a6e3c">NeurIPS</text>
+  <text x="442" y="98" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="#1a6e3c">2026</text>
+  <text x="442" y="114" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#444">−22.2%</text>
+  <text x="442" y="127" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#444">semantic</text>
+  <text x="442" y="140" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#444">leakage</text>
+  <line x1="382" y1="102" x2="398" y2="102" stroke="#27ae60" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <!-- caption row -->
+  <text x="250" y="195" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#555">EASE estimates forget-set logit support and subtracts it at inference time, recovering</text>
+  <text x="250" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#555">the retain-only posterior without retraining. Benchmarked on TOFU and MUSE.</text>
+</svg>

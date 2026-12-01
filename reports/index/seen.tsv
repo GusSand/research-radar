@@ -926,3 +926,13 @@ arxiv_id	first_date	first_file	appearances	title
 2611.34603	2026-11-29	reports/daily/2026-11-29.md	1	VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences
 2611.34623	2026-11-29	reports/daily/2026-11-29.md	1	From Models to Services: Systematizing Security Assurance for Model-as-a-Service
 2611.34831	2026-11-29	reports/daily/2026-11-29.md	1	Repairing the Trustworthiness of Distilled Language Models
+2611.40372	2026-12-01	reports/daily/2026-12-01.md	1	Suppressed or Absent? A Statistical Test for Language Model Unlearning
+2611.40439	2026-12-01	reports/daily/2026-12-01.md	1	What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction
+2611.40686	2026-12-01	reports/daily/2026-12-01.md	1	Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents
+2611.41116	2026-12-01	reports/daily/2026-12-01.md	1	Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation
+2611.41434	2026-12-01	reports/daily/2026-12-01.md	1	AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
+2611.41440	2026-12-01	reports/daily/2026-12-01.md	1	SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents
+2611.41714	2026-12-01	reports/daily/2026-12-01.md	1	Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation
+2611.41785	2026-12-01	reports/daily/2026-12-01.md	1	LLMs Leak Secrets Through Unrelated Outputs
+2611.41839	2026-12-01	reports/daily/2026-12-01.md	1	Flowsh: An Information Flow-Controlled Shell for AI Agents
+2611.41910	2026-12-01	reports/daily/2026-12-01.md	1	SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection

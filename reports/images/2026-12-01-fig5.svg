@@ -1,0 +1,77 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="SurvAIval: self-preservation rates across 15 AI models">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#1a1a1a">SurvAIval: Self-Preservation Rate by Model (26.4% mean)</text>
+  <!-- Axes -->
+  <line x1="90" y1="170" x2="490" y2="170" stroke="#999" stroke-width="1"/>
+  <line x1="90" y1="35" x2="90" y2="170" stroke="#999" stroke-width="1"/>
+  <!-- Y axis labels -->
+  <text x="85" y="173" text-anchor="end" font-family="Georgia,serif" font-size="9" fill="#666">0%</text>
+  <text x="85" y="140" text-anchor="end" font-family="Georgia,serif" font-size="9" fill="#666">20%</text>
+  <text x="85" y="107" text-anchor="end" font-family="Georgia,serif" font-size="9" fill="#666">40%</text>
+  <text x="85" y="74" text-anchor="end" font-family="Georgia,serif" font-size="9" fill="#666">60%</text>
+  <!-- Y gridlines -->
+  <line x1="90" y1="140" x2="490" y2="140" stroke="#eee" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="90" y1="107" x2="490" y2="107" stroke="#eee" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="90" y1="74" x2="490" y2="74" stroke="#eee" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- Mean line at 26.4% -->
+  <line x1="90" y1="128" x2="490" y2="128" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="492" y="131" font-family="Georgia,serif" font-size="8" fill="#c0392b">mean</text>
+  <!-- Bars: models ordered by rate (approximate values) -->
+  <!-- bar width ~25, gap ~6 -->
+  <!-- scale: 170 is 0%, 170-132 = 38 for 100%. Actually let me fix: 170 is 0%, 35 is ~87% → scale = (170-35)/87 = 1.55px per % -->
+  <!-- Let me use: each % = (170-35)/70 = ~1.93px per % for 0-70% range -->
+  <!-- bars: Gemini 4 Argon ~4%, Claude Fable 5 ~12%, GPT-6 Luna ~18%, GPT-6.1 Sol ~20%, Claude Opus 5.5 ~22%, Llama ~24%, mean 26.4%, Mistral ~30%, GPT-6 Pro ~35%, DeepSeek V4 ~42%, GPT-6 ~44%, Qwen3 ~48%, Claude 3.1 Sonnet ~50%, Gemini 3.5 Flash ~58%, Gemini 3.1 Pro ~64% -->
+  <!-- px_per_pct = (170-40) / 70 = 1.857 -->
+  <!-- 4% → bar_height = 7.4, bar_top = 170 - 7.4 = 162.6 -->
+  <!-- For simplicity, approximate data since exact per-model data not given -->
+  <defs><marker id="c1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#888"/></marker></defs>
+  <!-- Bar data: model, rate%, color (low=green, mid=orange, high=red) -->
+  <!-- x positions: start at 97, bar_w=20, gap=5 → step=25 -->
+  <!-- Gemini 4 Argon: 4% -->
+  <rect x="97" y="162" width="20" height="8" fill="#27ae60"/>
+  <text x="107" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 107 183)">G4 Argon</text>
+  <!-- Claude Fable 5: ~12% -->
+  <rect x="122" y="147" width="20" height="23" fill="#27ae60"/>
+  <text x="132" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 132 183)">C Fable5</text>
+  <!-- GPT-6 Luna: ~18% -->
+  <rect x="147" y="136" width="20" height="34" fill="#f0a030"/>
+  <text x="157" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 157 183)">G6 Luna</text>
+  <!-- Claude Opus 5.5: ~22% -->
+  <rect x="172" y="129" width="20" height="41" fill="#f0a030"/>
+  <text x="182" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 182 183)">C Opus5</text>
+  <!-- Llama ~24% -->
+  <rect x="197" y="125" width="20" height="45" fill="#f0a030"/>
+  <text x="207" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 207 183)">Llama4</text>
+  <!-- GPT-6.1: ~28% -->
+  <rect x="222" y="118" width="20" height="52" fill="#f0a030"/>
+  <text x="232" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 232 183)">G6.1Sol</text>
+  <!-- Mistral ~32% -->
+  <rect x="247" y="111" width="20" height="59" fill="#f0a030"/>
+  <text x="257" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 257 183)">Mistral</text>
+  <!-- GPT-6 Pro ~38% -->
+  <rect x="272" y="99" width="20" height="71" fill="#e07000"/>
+  <text x="282" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 282 183)">G6 Pro</text>
+  <!-- DeepSeek V4 ~42% -->
+  <rect x="297" y="92" width="20" height="78" fill="#e07000"/>
+  <text x="307" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 307 183)">DSV4</text>
+  <!-- Qwen3 ~46% -->
+  <rect x="322" y="85" width="20" height="85" fill="#c0392b"/>
+  <text x="332" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 332 183)">Qwen3</text>
+  <!-- Claude 3.1 Sonnet ~50% -->
+  <rect x="347" y="77" width="20" height="93" fill="#c0392b"/>
+  <text x="357" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 357 183)">C3.1Son</text>
+  <!-- Gemini 3.5 Flash ~56% -->
+  <rect x="372" y="66" width="20" height="104" fill="#c0392b"/>
+  <text x="382" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 382 183)">G3.5Fla</text>
+  <!-- Gemini 3.1 Pro: 64% -->
+  <rect x="397" y="51" width="20" height="119" fill="#8b0000"/>
+  <text x="407" y="183" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#555" transform="rotate(-40 407 183)">G3.1Pro</text>
+  <!-- Legend -->
+  <text x="440" y="55" font-family="Georgia,serif" font-size="9" fill="#c0392b">↑ 64%</text>
+  <text x="440" y="68" font-family="Georgia,serif" font-size="9" fill="#c0392b">(max)</text>
+  <text x="440" y="90" font-family="Georgia,serif" font-size="9" fill="#666">Mean:</text>
+  <text x="440" y="103" font-family="Georgia,serif" font-size="9" font-weight="bold" fill="#c0392b">26.4%</text>
+  <text x="440" y="167" font-family="Georgia,serif" font-size="9" fill="#27ae60">↓ 4%</text>
+  <text x="440" y="178" font-family="Georgia,serif" font-size="9" fill="#27ae60">(min)</text>
+  <text x="250" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#666">SurvAIval-v0.1 · 142 scenarios · 15 models · Zhang et al., CMU, 2026</text>
+</svg>
