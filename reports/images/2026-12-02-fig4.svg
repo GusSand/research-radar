@@ -1,0 +1,37 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="WITNESS architecture: replica-gated commitment eliminates harm while maintaining task completion">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#1a1a1a">WITNESS: execution evidence gates tool commitment</text>
+  <defs>
+    <marker id="aw1" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#888"/>
+    </marker>
+    <marker id="aw2" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#1a6e3c"/>
+    </marker>
+    <marker id="aw3" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#b02020"/>
+    </marker>
+  </defs>
+  <rect x="15" y="80" width="90" height="52" rx="4" fill="#e8edf8" stroke="#1a4f99" stroke-width="1.5"/>
+  <text x="60" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#1a4f99">LLM Agent</text>
+  <text x="60" y="120" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">proposes tool call</text>
+  <line x1="105" y1="106" x2="150" y2="106" stroke="#888" stroke-width="1.5" marker-end="url(#aw1)"/>
+  <rect x="150" y="68" width="110" height="76" rx="4" fill="#fff3e0" stroke="#a05c00" stroke-width="1.5"/>
+  <text x="205" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="#a05c00">WITNESS</text>
+  <text x="205" y="106" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">run on isolated</text>
+  <text x="205" y="118" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">replica first</text>
+  <text x="205" y="132" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">check admissibility</text>
+  <line x1="260" y1="90" x2="310" y2="68" stroke="#1a6e3c" stroke-width="1.5" marker-end="url(#aw2)"/>
+  <rect x="310" y="38" width="120" height="52" rx="4" fill="#e8f5ee" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="370" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="#1a6e3c">Admissible</text>
+  <text x="370" y="74" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">commit to real backend</text>
+  <text x="370" y="88" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">task completion unchanged</text>
+  <line x1="260" y1="122" x2="310" y2="140" stroke="#b02020" stroke-width="1.5" marker-end="url(#aw3)"/>
+  <rect x="310" y="130" width="120" height="52" rx="4" fill="#fdeaea" stroke="#b02020" stroke-width="1.5"/>
+  <text x="370" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="bold" fill="#b02020">Not admissible</text>
+  <text x="370" y="166" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">block: harm = 0</text>
+  <text x="370" y="180" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">vs. 1/3 for 11 baselines</text>
+  <rect x="15" y="168" width="295" height="30" rx="3" fill="#f5f5f5" stroke="#ddd" stroke-width="1"/>
+  <text x="162" y="184" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">Tested: AgentDojo, AppWorld, GitLab, Stripe test API · 10 models</text>
+  <text x="250" y="210" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#888">arXiv:2612.01175</text>
+</svg>

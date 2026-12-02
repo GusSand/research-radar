@@ -1,0 +1,45 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Refusal Steering threat model: open-weight model refusal collapses under steering, enabling harmful agent">
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- Left box: open-weight model -->
+  <rect x="20" y="60" width="130" height="100" rx="6" fill="#e8edf8" stroke="#1a4f99" stroke-width="1.5"/>
+  <text x="85" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#1a1a1a">Open-weight</text>
+  <text x="85" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#1a1a1a">LLM</text>
+  <text x="85" y="134" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#444">Refusal: 29–85%</text>
+  <text x="85" y="148" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#444">Harmful completion: low</text>
+  <!-- Arrow 1 -->
+  <line x1="150" y1="110" x2="195" y2="110" stroke="#888" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <defs>
+    <marker id="arr1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#888"/>
+    </marker>
+  </defs>
+  <!-- Middle box: refusal direction steering -->
+  <rect x="195" y="40" width="110" height="140" rx="6" fill="#fff3e0" stroke="#a05c00" stroke-width="1.5"/>
+  <text x="250" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#a05c00">Refusal</text>
+  <text x="250" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#a05c00">Direction</text>
+  <text x="250" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#a05c00">Steering</text>
+  <line x1="220" y1="128" x2="280" y2="128" stroke="#a05c00" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="250" y="145" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">weight-level</text>
+  <text x="250" y="158" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">download access</text>
+  <text x="250" y="171" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#444">only</text>
+  <!-- Arrow 2 -->
+  <defs>
+    <marker id="arr2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#888"/>
+    </marker>
+  </defs>
+  <line x1="305" y1="110" x2="350" y2="110" stroke="#888" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <!-- Right box: harmful agent -->
+  <rect x="350" y="60" width="130" height="100" rx="6" fill="#fdeaea" stroke="#b02020" stroke-width="1.5"/>
+  <text x="415" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#b02020">Capable</text>
+  <text x="415" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#b02020">Harmful Agent</text>
+  <text x="415" y="134" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#b02020">Refusal: 0–3%</text>
+  <text x="415" y="148" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#b02020">Harmful task: 73%</text>
+  <!-- Title -->
+  <text x="250" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#1a1a1a">Threat model: refusal steering on open-weight LLMs</text>
+  <!-- Arch labels -->
+  <text x="85" y="175" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#888">4 model families</text>
+  <text x="415" y="175" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" fill="#888">all 4 families affected</text>
+  <!-- EACL label -->
+  <text x="250" y="208" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#1a6e3c">EACL 2027 · arXiv:2612.01145</text>
+</svg>

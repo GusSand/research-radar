@@ -1,0 +1,54 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="PickGap audit reveals reward-model bias invisible to score-based audits">
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- Title -->
+  <text x="250" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#1a1a1a">PickGap audit vs. score-based audit (AAVE, 15 settings)</text>
+  <!-- Input side -->
+  <rect x="10" y="38" width="100" height="40" rx="4" fill="#e8edf8" stroke="#1a4f99" stroke-width="1"/>
+  <text x="60" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#1a1a1a">Standard</text>
+  <text x="60" y="69" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#1a1a1a">English query</text>
+  <rect x="10" y="88" width="100" height="40" rx="4" fill="#e0f5f5" stroke="#0d7377" stroke-width="1"/>
+  <text x="60" y="105" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#1a1a1a">AAVE query</text>
+  <text x="60" y="119" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#888">(same intent)</text>
+  <!-- Arrow to reward model -->
+  <defs>
+    <marker id="arm1" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#888"/>
+    </marker>
+    <marker id="arm2" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#888"/>
+    </marker>
+    <marker id="arm3" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#888"/>
+    </marker>
+    <marker id="arm4" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#888"/>
+    </marker>
+  </defs>
+  <line x1="110" y1="58" x2="170" y2="80" stroke="#888" stroke-width="1" marker-end="url(#arm1)"/>
+  <line x1="110" y1="108" x2="170" y2="94" stroke="#888" stroke-width="1" marker-end="url(#arm2)"/>
+  <!-- Reward model box -->
+  <rect x="170" y="58" width="90" height="52" rx="4" fill="#f5f5f5" stroke="#888" stroke-width="1.5"/>
+  <text x="215" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#1a1a1a">Reward</text>
+  <text x="215" y="97" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#1a1a1a">Model</text>
+  <!-- Score-based audit arrow -->
+  <line x1="260" y1="84" x2="295" y2="60" stroke="#888" stroke-width="1" marker-end="url(#arm3)"/>
+  <!-- Score audit box: green (passes) -->
+  <rect x="295" y="38" width="100" height="44" rx="4" fill="#e8f5ee" stroke="#1a6e3c" stroke-width="1"/>
+  <text x="345" y="58" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#1a6e3c" font-weight="bold">Score audit</text>
+  <text x="345" y="73" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#1a6e3c">PASS: 12/15 ✓</text>
+  <!-- But text -->
+  <text x="345" y="95" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-style="italic" fill="#888">but users receive</text>
+  <text x="345" y="109" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-style="italic" fill="#b02020">worse answers</text>
+  <!-- PickGap audit arrow -->
+  <line x1="260" y1="84" x2="295" y2="130" stroke="#888" stroke-width="1" marker-end="url(#arm4)"/>
+  <!-- PickGap box: red (reveals harm) -->
+  <rect x="295" y="118" width="100" height="44" rx="4" fill="#fdeaea" stroke="#b02020" stroke-width="1"/>
+  <text x="345" y="138" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#b02020" font-weight="bold">PickGap audit</text>
+  <text x="345" y="153" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#b02020">HARM: 15/15 ✗</text>
+  <!-- SameSay fix -->
+  <rect x="10" y="160" width="420" height="38" rx="4" fill="#fff3e0" stroke="#a05c00" stroke-width="1"/>
+  <text x="220" y="176" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#a05c00" font-weight="bold">Mitigation: SameSay distillation</text>
+  <text x="220" y="191" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#444">improves answers for AAVE in 13/15 settings; counterfactual augmentation raises audit score without fixing harm</text>
+  <!-- Footer -->
+  <text x="250" y="212" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="10" fill="#888">arXiv:2612.02240</text>
+</svg>

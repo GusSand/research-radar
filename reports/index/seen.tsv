@@ -936,3 +936,13 @@ arxiv_id	first_date	first_file	appearances	title
 2611.41785	2026-12-01	reports/daily/2026-12-01.md	1	LLMs Leak Secrets Through Unrelated Outputs
 2611.41839	2026-12-01	reports/daily/2026-12-01.md	1	Flowsh: An Information Flow-Controlled Shell for AI Agents
 2611.41910	2026-12-01	reports/daily/2026-12-01.md	1	SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+2612.00864	2026-12-02	reports/daily/2026-12-02.md	1	A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters
+2612.01145	2026-12-02	reports/daily/2026-12-02.md	1	Refusal Steering Creates Capable and Dangerous Agents
+2612.01175	2026-12-02	reports/daily/2026-12-02.md	1	Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use
+2612.02221	2026-12-02	reports/daily/2026-12-02.md	1	How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3
+2612.02240	2026-12-02	reports/daily/2026-12-02.md	1	The Harm Audits Can't See: How Reward-Model Bias Reaches Users
+2612.02340	2026-12-02	reports/daily/2026-12-02.md	1	Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification
+2612.02348	2026-12-02	reports/daily/2026-12-02.md	1	Investigating Soft Evasive Refusal in LLMs: Distractors Push Models Toward a Steerable Direction
+2612.02376	2026-12-02	reports/daily/2026-12-02.md	1	Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent
+2612.02409	2026-12-02	reports/daily/2026-12-02.md	1	The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice
+2612.02425	2026-12-02	reports/daily/2026-12-02.md	1	Characterizing Latent Reasoning Dynamics in LLMs
