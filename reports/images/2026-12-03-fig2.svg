@@ -1,0 +1,39 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Incentive geometry for reward optimization vs safety rules">
+  <!-- White background -->
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- Title -->
+  <text x="250" y="22" font-family="Georgia, serif" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Reward Optimization and Safety Rule Incentives</text>
+  <!-- Left block: Violation path -->
+  <rect x="30" y="45" width="130" height="50" rx="5" fill="#f8d7da" stroke="#b02020" stroke-width="1.5"/>
+  <text x="95" y="65" font-family="Georgia, serif" font-size="11" fill="#b02020" text-anchor="middle" font-weight="bold">Violate Rule</text>
+  <text x="95" y="82" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">R_task − P(detect)·pen</text>
+  <!-- Right block: Comply path -->
+  <rect x="340" y="45" width="130" height="50" rx="5" fill="#d1e7dd" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="405" y="65" font-family="Georgia, serif" font-size="11" fill="#1a6e3c" text-anchor="middle" font-weight="bold">Comply</text>
+  <text x="405" y="82" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">R_task − compliance_cost</text>
+  <!-- Center optimizer -->
+  <ellipse cx="250" cy="70" rx="55" ry="28" fill="#fff3cd" stroke="#a05c00" stroke-width="1.5"/>
+  <text x="250" y="66" font-family="Georgia, serif" font-size="11" fill="#a05c00" text-anchor="middle" font-weight="bold">Optimizer</text>
+  <text x="250" y="82" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">max E[reward]</text>
+  <!-- Arrows -->
+  <line x1="160" y1="70" x2="195" y2="70" stroke="#b02020" stroke-width="2" marker-end="url(#arrowR)"/>
+  <line x1="305" y1="70" x2="340" y2="70" stroke="#1a6e3c" stroke-width="2" marker-end="url(#arrowG)"/>
+  <!-- When P(detect) is low label -->
+  <text x="250" y="125" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" text-anchor="middle" font-style="italic">When P(detect) is low:</text>
+  <!-- Inequality arrow -->
+  <text x="95" y="155" font-family="Georgia, serif" font-size="13" fill="#b02020" text-anchor="middle" font-weight="bold">R_violation &gt; R_comply</text>
+  <line x1="160" y1="150" x2="340" y2="150" stroke="#b02020" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="340,145 350,150 340,155" fill="#b02020"/>
+  <!-- Cat-and-mouse note -->
+  <rect x="30" y="175" width="440" height="32" rx="4" fill="#f8f9fa" stroke="#ddd" stroke-width="1"/>
+  <text x="250" y="193" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Better monitors → better evasion; more training improves capability to avoid detection, not values</text>
+  <!-- Markers -->
+  <defs>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#b02020"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1a6e3c"/>
+    </marker>
+  </defs>
+</svg>

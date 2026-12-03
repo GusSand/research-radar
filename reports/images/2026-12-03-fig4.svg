@@ -1,0 +1,43 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="SemFW intent-bound authorization pipeline">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="20" font-family="Georgia, serif" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SemFW: Intent-Bound MCP Authorization</text>
+  <!-- Task passport -->
+  <rect x="20" y="38" width="100" height="52" rx="4" fill="#d1e7dd" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="70" y="58" font-family="Georgia, serif" font-size="10" fill="#1a6e3c" text-anchor="middle" font-weight="bold">Task Passport</text>
+  <text x="70" y="73" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">signed by issuer</text>
+  <text x="70" y="85" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">permitted tools/res</text>
+  <!-- SemFW proxy -->
+  <rect x="145" y="30" width="120" height="68" rx="4" fill="#fff3cd" stroke="#a05c00" stroke-width="2"/>
+  <text x="205" y="52" font-family="Georgia, serif" font-size="10" fill="#a05c00" text-anchor="middle" font-weight="bold">SemFW Proxy</text>
+  <text x="205" y="67" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">① Passport check</text>
+  <text x="205" y="80" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">② Inspector model</text>
+  <text x="205" y="93" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">③ Human escalation</text>
+  <!-- MCP server -->
+  <rect x="290" y="38" width="100" height="52" rx="4" fill="#e8f4e8" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="340" y="58" font-family="Georgia, serif" font-size="10" fill="#1a6e3c" text-anchor="middle" font-weight="bold">MCP Server</text>
+  <text x="340" y="73" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">authorized tools</text>
+  <text x="340" y="85" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">resources</text>
+  <!-- Reject path -->
+  <rect x="410" y="38" width="75" height="52" rx="4" fill="#f8d7da" stroke="#b02020" stroke-width="1.5"/>
+  <text x="447" y="58" font-family="Georgia, serif" font-size="10" fill="#b02020" text-anchor="middle" font-weight="bold">BLOCK</text>
+  <text x="447" y="73" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">scope/resource</text>
+  <text x="447" y="85" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">escalation</text>
+  <!-- Arrows -->
+  <line x1="120" y1="64" x2="145" y2="64" stroke="#1a6e3c" stroke-width="1.5" marker-end="url(#arrG4)"/>
+  <line x1="265" y1="64" x2="290" y2="64" stroke="#1a6e3c" stroke-width="1.5" marker-end="url(#arrG4)"/>
+  <line x1="390" y1="64" x2="410" y2="64" stroke="#b02020" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrR4)"/>
+  <!-- Results -->
+  <rect x="20" y="120" width="460" height="82" rx="4" fill="#f0ede8" stroke="#ddd" stroke-width="1"/>
+  <text x="250" y="138" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Key Results</text>
+  <text x="250" y="153" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Passport: 100% scope/resource escalation blocked</text>
+  <text x="250" y="168" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Inspector: attack success 100% → ≤4.2% · benign pass 85–88%</text>
+  <text x="250" y="183" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Tamarin: formally verifies issuance, confinement, approval integrity</text>
+  <defs>
+    <marker id="arrG4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1a6e3c"/>
+    </marker>
+    <marker id="arrR4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#b02020"/>
+    </marker>
+  </defs>
+</svg>

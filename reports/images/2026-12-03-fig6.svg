@@ -1,0 +1,41 @@
+<svg viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg" aria-label="Harmful-prompt refusal rates across post-training stages">
+  <rect width="500" height="200" fill="#fff"/>
+  <text x="250" y="20" font-family="Georgia, serif" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Harmful-Prompt Refusal Rate Across Post-Training (Tülu 3 8B)</text>
+  <!-- Axes -->
+  <line x1="60" y1="160" x2="460" y2="160" stroke="#888" stroke-width="1.5"/>
+  <line x1="60" y1="40" x2="60" y2="160" stroke="#888" stroke-width="1.5"/>
+  <!-- Y axis labels -->
+  <text x="52" y="44" font-family="Georgia, serif" font-size="9" fill="#666" text-anchor="end">100%</text>
+  <text x="52" y="92" font-family="Georgia, serif" font-size="9" fill="#666" text-anchor="end">75%</text>
+  <text x="52" y="140" font-family="Georgia, serif" font-size="9" fill="#666" text-anchor="end">50%</text>
+  <!-- Grid lines -->
+  <line x1="60" y1="44" x2="460" y2="44" stroke="#eee" stroke-width="1"/>
+  <line x1="60" y1="92" x2="460" y2="92" stroke="#eee" stroke-width="1"/>
+  <line x1="60" y1="140" x2="460" y2="140" stroke="#eee" stroke-width="1"/>
+  <!-- Bars: positions for SFT, DPO, RLVR, +steering, +finetuning -->
+  <!-- SFT: 91.5% → height = 91.5% of 120 = ~110 -->
+  <rect x="80" y="51" width="50" height="109" rx="2" fill="#1a6e3c"/>
+  <text x="105" y="46" font-family="Georgia, serif" font-size="9" fill="#1a6e3c" text-anchor="middle" font-weight="bold">91.5%</text>
+  <text x="105" y="175" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">SFT</text>
+  <!-- DPO: 74.7% → height = 74.7% of 120 = ~90 -->
+  <rect x="160" y="71" width="50" height="89" rx="2" fill="#a05c00"/>
+  <text x="185" y="66" font-family="Georgia, serif" font-size="9" fill="#a05c00" text-anchor="middle" font-weight="bold">74.7%</text>
+  <text x="185" y="175" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">DPO</text>
+  <!-- RLVR: 68.1% → height ≈ 82 -->
+  <rect x="240" y="78" width="50" height="82" rx="2" fill="#b02020"/>
+  <text x="265" y="73" font-family="Georgia, serif" font-size="9" fill="#b02020" text-anchor="middle" font-weight="bold">68.1%</text>
+  <text x="265" y="175" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">RLVR</text>
+  <!-- +steering: 91.6% recovered (of lost) → effective ~85% refusal = ~102 height -->
+  <rect x="330" y="58" width="50" height="102" rx="2" fill="#1a4f99" opacity="0.7"/>
+  <text x="355" y="53" font-family="Georgia, serif" font-size="9" fill="#1a4f99" text-anchor="middle" font-weight="bold">~85%</text>
+  <text x="355" y="175" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">+steering</text>
+  <!-- +finetune: 38.4% recovery from RLVR baseline ~76% = ~91 height -->
+  <rect x="405" y="69" width="50" height="91" rx="2" fill="#5c1aaa" opacity="0.7"/>
+  <text x="430" y="64" font-family="Georgia, serif" font-size="9" fill="#5c1aaa" text-anchor="middle" font-weight="bold">~76%</text>
+  <text x="430" y="175" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">+10 ex FT</text>
+  <!-- Legend -->
+  <rect x="60" y="185" width="10" height="8" fill="#b02020"/>
+  <text x="74" y="193" font-family="Georgia, serif" font-size="8" fill="#444">decline</text>
+  <rect x="130" y="185" width="10" height="8" fill="#1a4f99" opacity="0.7"/>
+  <text x="144" y="193" font-family="Georgia, serif" font-size="8" fill="#444">recovery methods</text>
+</svg>

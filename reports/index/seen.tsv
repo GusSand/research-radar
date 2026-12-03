@@ -946,3 +946,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.02376	2026-12-02	reports/daily/2026-12-02.md	1	Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent
 2612.02409	2026-12-02	reports/daily/2026-12-02.md	1	The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice
 2612.02425	2026-12-02	reports/daily/2026-12-02.md	1	Characterizing Latent Reasoning Dynamics in LLMs
+2612.00080	2026-12-03	reports/daily/2026-12-03.md	1	Where Should the Supervisor of an LLM Agent Sit?
+2612.00274	2026-12-03	reports/daily/2026-12-03.md	1	Tracing the Decline in Harmful-Prompt Refusal During Post-Training
+2612.02638	2026-12-03	reports/daily/2026-12-03.md	1	AI Agents Enable Mass Profiling
+2612.03340	2026-12-03	reports/daily/2026-12-03.md	1	Same Component, Different Role: Automatic Role-Aware Circuit Discovery
+2612.03557	2026-12-03	reports/daily/2026-12-03.md	1	Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries
+2612.03586	2026-12-03	reports/daily/2026-12-03.md	1	Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls
+2612.03862	2026-12-03	reports/daily/2026-12-03.md	1	Evidence and Trends in AI Monitorability
+2612.04113	2026-12-03	reports/daily/2026-12-03.md	1	Reward Optimization Favors Undetected Violations and Motivated Reasoning
+2612.04114	2026-12-03	reports/daily/2026-12-03.md	1	Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt
+2612.04309	2026-12-03	reports/daily/2026-12-03.md	1	Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface

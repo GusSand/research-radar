@@ -1,0 +1,38 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="LotAGuard split-plane architecture">
+  <!-- White background -->
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="20" font-family="Georgia, serif" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="bold">LotAGuard: MCP-to-Kernel Split-Plane Architecture</text>
+  <!-- MCP layer -->
+  <rect x="20" y="35" width="140" height="55" rx="5" fill="#e8f4e8" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="90" y="55" font-family="Georgia, serif" font-size="11" fill="#1a6e3c" text-anchor="middle" font-weight="bold">MCP Agent</text>
+  <text x="90" y="72" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Tool calls</text>
+  <text x="90" y="85" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">(Class-I / II)</text>
+  <!-- LotAGuard middle -->
+  <rect x="180" y="30" width="140" height="90" rx="5" fill="#fff3cd" stroke="#a05c00" stroke-width="2"/>
+  <text x="250" y="52" font-family="Georgia, serif" font-size="11" fill="#a05c00" text-anchor="middle" font-weight="bold">LotAGuard</text>
+  <text x="250" y="68" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">① Causal attribution</text>
+  <text x="250" y="83" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">② Hunk-blame lineage</text>
+  <text x="250" y="98" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">③ Task-level eval</text>
+  <text x="250" y="113" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">eBPF/ETW &lt;1ms</text>
+  <!-- Kernel/OS layer -->
+  <rect x="340" y="35" width="140" height="55" rx="5" fill="#f8d7da" stroke="#b02020" stroke-width="1.5"/>
+  <text x="410" y="55" font-family="Georgia, serif" font-size="11" fill="#b02020" text-anchor="middle" font-weight="bold">OS / Kernel</text>
+  <text x="410" y="72" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">Process trees</text>
+  <text x="410" y="85" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">syscalls, sockets</text>
+  <!-- Arrows -->
+  <line x1="160" y1="62" x2="180" y2="62" stroke="#1a6e3c" stroke-width="2" marker-end="url(#arrG3)"/>
+  <line x1="320" y1="62" x2="340" y2="62" stroke="#a05c00" stroke-width="2" marker-end="url(#arrA3)"/>
+  <!-- Results row -->
+  <rect x="20" y="145" width="460" height="58" rx="5" fill="#f0ede8" stroke="#ddd" stroke-width="1"/>
+  <text x="250" y="162" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Results on AgentDojo + InjecAgent</text>
+  <text x="250" y="178" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">16/16 Class-I attacks detected · 0 false positives</text>
+  <text x="250" y="193" font-family="Georgia, serif" font-size="10" fill="#444" text-anchor="middle">100 SWE-bench: 0 blocking FPs · 1% step-ups · ≤15 KB resident</text>
+  <defs>
+    <marker id="arrG3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1a6e3c"/>
+    </marker>
+    <marker id="arrA3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#a05c00"/>
+    </marker>
+  </defs>
+</svg>
