@@ -956,3 +956,12 @@ arxiv_id	first_date	first_file	appearances	title
 2612.04113	2026-12-03	reports/daily/2026-12-03.md	1	Reward Optimization Favors Undetected Violations and Motivated Reasoning
 2612.04114	2026-12-03	reports/daily/2026-12-03.md	1	Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt
 2612.04309	2026-12-03	reports/daily/2026-12-03.md	1	Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface
+2612.00347	2026-12-04	reports/daily/2026-12-04.md	1	Implementation Matters in Monitorability Evaluations
+2612.00573	2026-12-04	reports/daily/2026-12-04.md	1	Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning
+2612.00836	2026-12-04	reports/daily/2026-12-04.md	1	Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents
+2612.01116	2026-12-04	reports/daily/2026-12-04.md	1	CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models
+2612.04323	2026-12-04	reports/daily/2026-12-04.md	1	Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition
+2612.05484	2026-12-04	reports/daily/2026-12-04.md	1	Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space
+2612.05583	2026-12-04	reports/daily/2026-12-04.md	1	SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness
+2612.05682	2026-12-04	reports/daily/2026-12-04.md	1	Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks
+2612.05693	2026-12-04	reports/daily/2026-12-04.md	1	Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention
