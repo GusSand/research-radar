@@ -965,3 +965,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.05583	2026-12-04	reports/daily/2026-12-04.md	1	SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness
 2612.05682	2026-12-04	reports/daily/2026-12-04.md	1	Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks
 2612.05693	2026-12-04	reports/daily/2026-12-04.md	1	Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention
+2612.00254	2026-12-05	reports/daily/2026-12-05.md	1	What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses
+2612.00787	2026-12-05	reports/daily/2026-12-05.md	1	Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure
+2612.02865	2026-12-05	reports/daily/2026-12-05.md	1	What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending
+2612.04649	2026-12-05	reports/daily/2026-12-05.md	1	Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines
+2612.04826	2026-12-05	reports/daily/2026-12-05.md	1	OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant
+2612.05114	2026-12-05	reports/daily/2026-12-05.md	1	Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models
+2612.05505	2026-12-05	reports/daily/2026-12-05.md	1	Language Model Circuits Use Fewer Neurons at Higher Learning Rates
+2612.06023	2026-12-05	reports/daily/2026-12-05.md	1	SoK: Mapping LLM Agent Guardrails Against Real-World Incidents
+2612.06137	2026-12-05	reports/daily/2026-12-05.md	1	Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+2612.06206	2026-12-05	reports/daily/2026-12-05.md	1	What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement
