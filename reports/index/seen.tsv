@@ -937,7 +937,7 @@ arxiv_id	first_date	first_file	appearances	title
 2611.41839	2026-12-01	reports/daily/2026-12-01.md	1	Flowsh: An Information Flow-Controlled Shell for AI Agents
 2611.41910	2026-12-01	reports/daily/2026-12-01.md	1	SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
 2612.00864	2026-12-02	reports/daily/2026-12-02.md	1	A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters
-2612.01145	2026-12-02	reports/daily/2026-12-02.md	1	Refusal Steering Creates Capable and Dangerous Agents
+2612.01145	2026-12-02	reports/daily/2026-12-02.md	2	Refusal Steering Creates Capable and Dangerous Agents
 2612.01175	2026-12-02	reports/daily/2026-12-02.md	1	Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use
 2612.02221	2026-12-02	reports/daily/2026-12-02.md	1	How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3
 2612.02240	2026-12-02	reports/daily/2026-12-02.md	1	The Harm Audits Can't See: How Reward-Model Bias Reaches Users
@@ -950,25 +950,25 @@ arxiv_id	first_date	first_file	appearances	title
 2612.00274	2026-12-03	reports/daily/2026-12-03.md	1	Tracing the Decline in Harmful-Prompt Refusal During Post-Training
 2612.02638	2026-12-03	reports/daily/2026-12-03.md	1	AI Agents Enable Mass Profiling
 2612.03340	2026-12-03	reports/daily/2026-12-03.md	1	Same Component, Different Role: Automatic Role-Aware Circuit Discovery
-2612.03557	2026-12-03	reports/daily/2026-12-03.md	1	Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries
+2612.03557	2026-12-03	reports/daily/2026-12-03.md	2	Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries
 2612.03586	2026-12-03	reports/daily/2026-12-03.md	1	Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls
-2612.03862	2026-12-03	reports/daily/2026-12-03.md	1	Evidence and Trends in AI Monitorability
-2612.04113	2026-12-03	reports/daily/2026-12-03.md	1	Reward Optimization Favors Undetected Violations and Motivated Reasoning
+2612.03862	2026-12-03	reports/daily/2026-12-03.md	2	Evidence and Trends in AI Monitorability
+2612.04113	2026-12-03	reports/daily/2026-12-03.md	2	Reward Optimization Favors Undetected Violations and Motivated Reasoning
 2612.04114	2026-12-03	reports/daily/2026-12-03.md	1	Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt
 2612.04309	2026-12-03	reports/daily/2026-12-03.md	1	Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface
-2612.00347	2026-12-04	reports/daily/2026-12-04.md	1	Implementation Matters in Monitorability Evaluations
-2612.00573	2026-12-04	reports/daily/2026-12-04.md	1	Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning
+2612.00347	2026-12-04	reports/daily/2026-12-04.md	2	Implementation Matters in Monitorability Evaluations
+2612.00573	2026-12-04	reports/daily/2026-12-04.md	2	Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning
 2612.00836	2026-12-04	reports/daily/2026-12-04.md	1	Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents
 2612.01116	2026-12-04	reports/daily/2026-12-04.md	1	CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models
-2612.04323	2026-12-04	reports/daily/2026-12-04.md	1	Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition
-2612.05484	2026-12-04	reports/daily/2026-12-04.md	1	Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space
+2612.04323	2026-12-04	reports/daily/2026-12-04.md	2	Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition
+2612.05484	2026-12-04	reports/daily/2026-12-04.md	2	Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space
 2612.05583	2026-12-04	reports/daily/2026-12-04.md	1	SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness
 2612.05682	2026-12-04	reports/daily/2026-12-04.md	1	Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks
-2612.05693	2026-12-04	reports/daily/2026-12-04.md	1	Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention
+2612.05693	2026-12-04	reports/daily/2026-12-04.md	2	Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention
 2612.00254	2026-12-05	reports/daily/2026-12-05.md	1	What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses
 2612.00787	2026-12-05	reports/daily/2026-12-05.md	1	Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure
 2612.02865	2026-12-05	reports/daily/2026-12-05.md	1	What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending
-2612.04649	2026-12-05	reports/daily/2026-12-05.md	1	Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines
+2612.04649	2026-12-05	reports/daily/2026-12-05.md	2	Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines
 2612.04826	2026-12-05	reports/daily/2026-12-05.md	1	OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant
 2612.05114	2026-12-05	reports/daily/2026-12-05.md	1	Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models
 2612.05505	2026-12-05	reports/daily/2026-12-05.md	1	Language Model Circuits Use Fewer Neurons at Higher Learning Rates
@@ -977,10 +977,11 @@ arxiv_id	first_date	first_file	appearances	title
 2612.06206	2026-12-05	reports/daily/2026-12-05.md	1	What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement
 2612.00112	2026-12-06	reports/daily/2026-12-06.md	1	One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models
 2612.00534	2026-12-06	reports/daily/2026-12-06.md	1	WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs
-2612.01196	2026-12-06	reports/daily/2026-12-06.md	1	VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks
+2612.01196	2026-12-06	reports/daily/2026-12-06.md	2	VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks
 2612.02318	2026-12-06	reports/daily/2026-12-06.md	1	AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection
 2612.02513	2026-12-06	reports/daily/2026-12-06.md	1	Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries
-2612.03021	2026-12-06	reports/daily/2026-12-06.md	1	MISO: Multi-Signal Internal-State Online Quality Monitoring for LLM Serving
+2612.03021	2026-12-06	reports/daily/2026-12-06.md	2	MISO: Multi-Signal Internal-State Online Quality Monitoring for LLM Serving
 2612.03700	2026-12-06	reports/daily/2026-12-06.md	1	Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices
-2612.04847	2026-12-06	reports/daily/2026-12-06.md	1	Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies
+2612.04847	2026-12-06	reports/daily/2026-12-06.md	2	Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies
 2612.06122	2026-12-06	reports/daily/2026-12-06.md	1	Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts
+2602.01600	2026-12-07	reports/weekly/2026-W50.md	1	Expected Harm: Rethinking Safety Evaluation of (Mis)Aligned LLMs
