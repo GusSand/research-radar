@@ -985,3 +985,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.04847	2026-12-06	reports/daily/2026-12-06.md	2	Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies
 2612.06122	2026-12-06	reports/daily/2026-12-06.md	1	Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts
 2602.01600	2026-12-07	reports/weekly/2026-W50.md	1	Expected Harm: Rethinking Safety Evaluation of (Mis)Aligned LLMs
+2612.10652	2026-12-08	reports/daily/2026-12-08.md	1	Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety
+2612.10811	2026-12-08	reports/daily/2026-12-08.md	1	Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison
+2612.11013	2026-12-08	reports/daily/2026-12-08.md	1	NXDirection: Bringing the NX-bit to the Residual Stream
+2612.11046	2026-12-08	reports/daily/2026-12-08.md	1	Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs
+2612.11053	2026-12-08	reports/daily/2026-12-08.md	1	Cross-model Refusal Transfer
+2612.11264	2026-12-08	reports/daily/2026-12-08.md	1	Unguided Automatic Jailbreaking
+2612.11370	2026-12-08	reports/daily/2026-12-08.md	1	Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models
+2612.11554	2026-12-08	reports/daily/2026-12-08.md	1	Keeping Safety Monitors When the Model Changes
+2612.11588	2026-12-08	reports/daily/2026-12-08.md	1	Obfuscation as the Next Stage of Prompt Injections
+2612.11691	2026-12-08	reports/daily/2026-12-08.md	1	Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
