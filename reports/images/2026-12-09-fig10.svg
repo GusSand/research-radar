@@ -1,0 +1,25 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Safe Deployment-Time Learning: naming attack exploits LLM synonym check; SafeDTL requires visual confirmation before merging class names">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="20" font-family="Georgia,serif" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SafeDTL vs Naming Attack</text>
+  <!-- DTL column -->
+  <rect x="20" y="35" width="195" height="120" rx="6" fill="#fff0f0" stroke="#b02020" stroke-width="1.5"/>
+  <text x="117" y="56" font-family="Georgia,serif" font-size="11" fill="#b02020" text-anchor="middle" font-weight="bold">DTL (baseline)</text>
+  <text x="117" y="74" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">LLM: "cat" ≈ "kitty" → merge</text>
+  <text x="117" y="90" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">No visual confirmation</text>
+  <text x="117" y="110" font-family="Georgia,serif" font-size="10" fill="#b02020" text-anchor="middle">Attack success: 72–89%</text>
+  <text x="117" y="128" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">GPT-5.6 Terra steered: 90%</text>
+  <text x="117" y="144" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">Prompt hardening: 23% (still vuln)</text>
+  <!-- SafeDTL column -->
+  <rect x="285" y="35" width="195" height="120" rx="6" fill="#f0f8f0" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="382" y="56" font-family="Georgia,serif" font-size="11" fill="#1a6e3c" text-anchor="middle" font-weight="bold">SafeDTL</text>
+  <text x="382" y="74" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">LLM: provisional proposal only</text>
+  <text x="382" y="90" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">Visual similarity required to merge</text>
+  <text x="382" y="110" font-family="Georgia,serif" font-size="10" fill="#1a6e3c" text-anchor="middle">Attack success: ≤2.2%</text>
+  <text x="382" y="128" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">GPT-5.6 Terra: 1.4%</text>
+  <text x="382" y="144" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">Clean accuracy: -1.1 to +2.0 pp</text>
+  <!-- vs separator -->
+  <text x="248" y="100" font-family="Georgia,serif" font-size="20" fill="#888" text-anchor="middle">vs</text>
+  <!-- Bottom result bar -->
+  <rect x="20" y="170" width="460" height="30" rx="4" fill="#f0f8f0"/>
+  <text x="250" y="190" font-family="Georgia,serif" font-size="12" fill="#1a6e3c" text-anchor="middle" font-weight="bold">SafeDTL: 72–89% attack success → ≤2.2%  with minimal clean accuracy impact</text>
+</svg>

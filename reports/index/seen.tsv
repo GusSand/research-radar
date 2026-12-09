@@ -995,3 +995,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.11554	2026-12-08	reports/daily/2026-12-08.md	1	Keeping Safety Monitors When the Model Changes
 2612.11588	2026-12-08	reports/daily/2026-12-08.md	1	Obfuscation as the Next Stage of Prompt Injections
 2612.11691	2026-12-08	reports/daily/2026-12-08.md	1	Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
+2612.12969	2026-12-09	reports/daily/2026-12-09.md	1	SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking
+2612.12990	2026-12-09	reports/daily/2026-12-09.md	1	Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation
+2612.13048	2026-12-09	reports/daily/2026-12-09.md	1	Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models
+2612.13127	2026-12-09	reports/daily/2026-12-09.md	1	The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines
+2612.13196	2026-12-09	reports/daily/2026-12-09.md	1	Discovering Circuits by Factorizing Weight-Activation Products
+2612.13272	2026-12-09	reports/daily/2026-12-09.md	1	Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory
+2612.13291	2026-12-09	reports/daily/2026-12-09.md	1	What the Final Model Hides: Identifying the Stability Gap in Machine Unlearning
+2612.13308	2026-12-09	reports/daily/2026-12-09.md	1	KeyholeBench: Reducing Evaluation Awareness with Least Privilege
+2612.13633	2026-12-09	reports/daily/2026-12-09.md	1	Safe Deployment-Time Learning from Untrusted Users
+2612.13645	2026-12-09	reports/daily/2026-12-09.md	1	Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models

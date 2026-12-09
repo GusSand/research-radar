@@ -1,0 +1,24 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Capacity Separation in Delta-Rule Memory: coupled write gate caps reliable capacity at linear in key dimension">
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- Title -->
+  <text x="250" y="22" font-family="Georgia,serif" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Delta-Rule Capacity Ceiling</text>
+  <!-- Left: uncoupled ideal -->
+  <rect x="20" y="35" width="195" height="90" rx="6" fill="#f0f8f0" stroke="#1a6e3c" stroke-width="1.5"/>
+  <text x="117" y="55" font-family="Georgia,serif" font-size="11" fill="#1a6e3c" text-anchor="middle" font-weight="bold">Exact-Diff (ideal)</text>
+  <text x="117" y="72" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">Capacity ~ d_k × d_v</text>
+  <text x="117" y="88" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">(matrix area)</text>
+  <text x="117" y="108" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">needs old values; cancels revision history</text>
+  <!-- Right: coupled delta-rule -->
+  <rect x="285" y="35" width="195" height="90" rx="6" fill="#fff0f0" stroke="#b02020" stroke-width="1.5"/>
+  <text x="382" y="55" font-family="Georgia,serif" font-size="11" fill="#b02020" text-anchor="middle" font-weight="bold">Coupled Delta Updates</text>
+  <text x="382" y="72" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">Capacity ~ d_k / δ²</text>
+  <text x="382" y="88" font-family="Georgia,serif" font-size="10" fill="#444" text-anchor="middle">(linear in key dim only)</text>
+  <text x="382" y="108" font-family="Georgia,serif" font-size="9" fill="#888" text-anchor="middle">revision erases untouched facts</text>
+  <!-- Divider arrow -->
+  <text x="248" y="85" font-family="Georgia,serif" font-size="20" fill="#888" text-anchor="middle">vs</text>
+  <!-- Theorem bar -->
+  <rect x="20" y="140" width="460" height="30" rx="4" fill="#f8f0e8"/>
+  <text x="250" y="160" font-family="Georgia,serif" font-size="12" fill="#b02020" text-anchor="middle" font-weight="bold">Theorem 1: coupled delta-rule caps capacity at O(d_k / δ²) regardless of revision count</text>
+  <!-- Implication -->
+  <text x="250" y="195" font-family="Georgia,serif" font-size="10" fill="#888" text-anchor="middle">Editing one fact can erase unrelated facts — even when edits are later reverted</text>
+</svg>
