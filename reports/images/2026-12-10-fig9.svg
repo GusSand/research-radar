@@ -1,0 +1,31 @@
+<svg viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg" aria-label="MA-STITM: multi-agent insider threat model with Intent Capsule defense layer">
+  <rect width="500" height="200" fill="#fff"/>
+  <!-- Org boundary -->
+  <rect x="10" y="10" width="480" height="130" rx="8" fill="none" stroke="#78909c" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="250" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#546e7a">Enterprise Trust Boundary</text>
+  <!-- Agents -->
+  <rect x="30" y="40" width="70" height="40" rx="4" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+  <text x="65" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1565c0" font-weight="bold">Agent A</text>
+  <text x="65" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1565c0">valid creds</text>
+  <rect x="130" y="40" width="70" height="40" rx="4" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2"/>
+  <text x="165" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1565c0" font-weight="bold">Agent B</text>
+  <text x="165" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1565c0">compromised</text>
+  <!-- Intent Capsule -->
+  <rect x="250" y="35" width="130" height="50" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="315" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#2e7d32" font-weight="bold">Intent Capsule</text>
+  <text x="315" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#2e7d32">task-id bound auth gate</text>
+  <text x="315" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#2e7d32">deterministic · no model text</text>
+  <!-- Tools -->
+  <rect x="410" y="40" width="65" height="40" rx="4" fill="#fce4ec" stroke="#b71c1c" stroke-width="1.2"/>
+  <text x="442" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#b71c1c" font-weight="bold">9 Tools</text>
+  <text x="442" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#b71c1c">payment/files</text>
+  <!-- Arrows -->
+  <defs><marker id="d1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><polygon points="0 0,7 3.5,0 7" fill="#666"/></marker></defs>
+  <line x1="200" y1="60" x2="250" y2="60" stroke="#e65100" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#d1)"/>
+  <line x1="380" y1="60" x2="410" y2="60" stroke="#2e7d32" stroke-width="1.2" marker-end="url(#d1)"/>
+  <!-- Result -->
+  <rect x="30" y="105" width="440" height="25" rx="4" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1"/>
+  <text x="250" y="121" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#6a1b9a">Intent Capsule blocked exfiltration where prompt hardening failed; $250K fraud in &lt;10s undefended</text>
+  <!-- Result label -->
+  <text x="250" y="185" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#444">Precision/Recall 1.000 (semantic drift detector, exfiltration scenario)</text>
+</svg>

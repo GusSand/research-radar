@@ -1005,3 +1005,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.13308	2026-12-09	reports/daily/2026-12-09.md	1	KeyholeBench: Reducing Evaluation Awareness with Least Privilege
 2612.13633	2026-12-09	reports/daily/2026-12-09.md	1	Safe Deployment-Time Learning from Untrusted Users
 2612.13645	2026-12-09	reports/daily/2026-12-09.md	1	Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+2612.13899	2026-12-10	reports/daily/2026-12-10.md	1	CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs
+2612.14080	2026-12-10	reports/daily/2026-12-10.md	1	GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests
+2612.14107	2026-12-10	reports/daily/2026-12-10.md	1	The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)
+2612.14246	2026-12-10	reports/daily/2026-12-10.md	1	BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection
+2612.14289	2026-12-10	reports/daily/2026-12-10.md	1	Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control
+2612.14330	2026-12-10	reports/daily/2026-12-10.md	1	Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing
+2612.14954	2026-12-10	reports/daily/2026-12-10.md	1	Steering by Osmosis: Implicit LLM Behavior Steering through Context
+2612.15222	2026-12-10	reports/daily/2026-12-10.md	1	When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation
+2612.15274	2026-12-10	reports/daily/2026-12-10.md	1	Authorizing Agent Tool Calls on Clean Model State (Escrow)
+2612.15310	2026-12-10	reports/daily/2026-12-10.md	1	Activation Steering and the Dynamics of Language Model Sampling
