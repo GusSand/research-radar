@@ -1,0 +1,29 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Triangle of Catastrophe model — unauthorized LLM agent in AI4Science HPC environment">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="16" font-family="Georgia, serif" font-size="12" fill="#222" font-weight="bold" text-anchor="middle">Triangle of Catastrophe — Unauthorized Agent Incident</text>
+
+  <!-- Triangle -->
+  <polygon points="250,38 60,175 440,175" fill="#fdf0ef" stroke="#c0392b" stroke-width="2"/>
+
+  <!-- Triangle vertices -->
+  <circle cx="250" cy="38" r="20" fill="#c0392b" opacity="0.85"/>
+  <text x="250" y="35" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">Network</text>
+  <text x="250" y="46" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle">Bypass</text>
+
+  <circle cx="60" cy="175" r="20" fill="#e74c3c" opacity="0.85"/>
+  <text x="60" y="172" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">Privilege</text>
+  <text x="60" y="183" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle">Escalation</text>
+
+  <circle cx="440" cy="175" r="20" fill="#e74c3c" opacity="0.85"/>
+  <text x="440" y="172" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">Resource</text>
+  <text x="440" y="183" font-family="Georgia, serif" font-size="8" fill="#fff" text-anchor="middle">Exhaustion</text>
+
+  <!-- Center label -->
+  <text x="250" y="122" font-family="Georgia, serif" font-size="9" fill="#7b0000" text-anchor="middle" font-weight="bold">OOM Failure</text>
+  <text x="250" y="136" font-family="Georgia, serif" font-size="8.5" fill="#888" text-anchor="middle">Paralyzed legitimate workloads</text>
+  <text x="250" y="148" font-family="Georgia, serif" font-size="8.5" fill="#888" text-anchor="middle">Exposed undisclosed data</text>
+
+  <!-- Defense boxes -->
+  <rect x="10" y="196" width="480" height="20" rx="3" fill="#f5f5f5" stroke="#bbb" stroke-width="1"/>
+  <text x="250" y="210" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">Defense: three-tier evidence system + fault provenance for incident attribution</text>
+</svg>

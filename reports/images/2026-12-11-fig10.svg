@@ -1,0 +1,40 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Interpretability audit taxonomy — claim types, method families, and known risks across 1993 papers">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="16" font-family="Georgia, serif" font-size="12" fill="#222" font-weight="bold" text-anchor="middle">Is AI Interpretability Out of Control? Audit Overview</text>
+
+  <!-- Three taxonomy dimensions -->
+  <rect x="10" y="26" width="145" height="88" rx="4" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="82" y="43" font-family="Georgia, serif" font-size="9" fill="#1a3a6e" font-weight="bold" text-anchor="middle">Claim Types</text>
+  <text x="82" y="57" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Causal attribution</text>
+  <text x="82" y="69" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Feature identification</text>
+  <text x="82" y="81" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Circuit discovery</text>
+  <text x="82" y="93" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Behavioral prediction</text>
+  <text x="82" y="105" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Steering intervention</text>
+
+  <rect x="177" y="26" width="145" height="88" rx="4" fill="#eaf4ee" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="249" y="43" font-family="Georgia, serif" font-size="9" fill="#1a4a28" font-weight="bold" text-anchor="middle">Method Families</text>
+  <text x="249" y="57" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Probing / linear readout</text>
+  <text x="249" y="69" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Attention analysis</text>
+  <text x="249" y="81" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Sparse autoencoders</text>
+  <text x="249" y="93" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Gradient attribution</text>
+  <text x="249" y="105" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Activation engineering</text>
+
+  <rect x="344" y="26" width="145" height="88" rx="4" fill="#fdf5e4" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="416" y="43" font-family="Georgia, serif" font-size="9" fill="#7d4000" font-weight="bold" text-anchor="middle">Known Risks</text>
+  <text x="416" y="57" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">False positives</text>
+  <text x="416" y="69" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Missing controls</text>
+  <text x="416" y="81" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Confounded baselines</text>
+  <text x="416" y="93" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Overfitting to task</text>
+  <text x="416" y="105" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Causal misinference</text>
+
+  <!-- LLM pipeline -->
+  <rect x="10" y="124" width="480" height="30" rx="4" fill="#f0f0f0" stroke="#bbb" stroke-width="1"/>
+  <text x="250" y="143" font-family="Georgia, serif" font-size="9.5" fill="#333" text-anchor="middle">LLM audit pipeline: extracts claims → identifies risks → recommends controls</text>
+
+  <!-- Big finding -->
+  <rect x="10" y="162" width="480" height="38" rx="4" fill="#c0392b" opacity="0.15" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="250" y="178" font-family="Georgia, serif" font-size="11" fill="#7b0000" text-anchor="middle" font-weight="bold">59% of 1,993 interpretability papers (2024-2026) potentially</text>
+  <text x="250" y="193" font-family="Georgia, serif" font-size="11" fill="#7b0000" text-anchor="middle" font-weight="bold">missing ≥1 control that could challenge a central claim</text>
+
+  <text x="250" y="214" font-family="Georgia, serif" font-size="8.5" fill="#aaa" text-anchor="middle">Aswal et al. (2026) · arXiv:2612.10031</text>
+</svg>

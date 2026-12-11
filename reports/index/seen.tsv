@@ -1015,3 +1015,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.15222	2026-12-10	reports/daily/2026-12-10.md	1	When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation
 2612.15274	2026-12-10	reports/daily/2026-12-10.md	1	Authorizing Agent Tool Calls on Clean Model State (Escrow)
 2612.15310	2026-12-10	reports/daily/2026-12-10.md	1	Activation Steering and the Dynamics of Language Model Sampling
+2612.01078	2026-12-11	reports/daily/2026-12-11.md	1	From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation
+2612.08417	2026-12-11	reports/daily/2026-12-11.md	1	Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models
+2612.10031	2026-12-11	reports/daily/2026-12-11.md	1	Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks
+2612.10167	2026-12-11	reports/daily/2026-12-11.md	1	What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking
+2612.10582	2026-12-11	reports/daily/2026-12-11.md	1	What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines
+2612.11983	2026-12-11	reports/daily/2026-12-11.md	1	Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs
+2612.13458	2026-12-11	reports/daily/2026-12-11.md	1	Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC
+2612.15364	2026-12-11	reports/daily/2026-12-11.md	1	DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
+2612.16786	2026-12-11	reports/daily/2026-12-11.md	1	CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models
+2612.17122	2026-12-11	reports/daily/2026-12-11.md	1	When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate

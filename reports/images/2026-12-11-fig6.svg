@@ -1,0 +1,35 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Figure 1: SALSA — attention dilution mechanism and two-stage correction for long-context safety">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="16" font-family="Georgia, serif" font-size="12" fill="#222" font-weight="bold" text-anchor="middle">SALSA: Fixing Long-Context Safety Degradation</text>
+
+  <!-- Problem -->
+  <text x="10" y="34" font-family="Georgia, serif" font-size="10" fill="#c0392b" font-weight="bold">Problem</text>
+  <rect x="10" y="38" width="480" height="38" rx="4" fill="#fdf0ef" stroke="#e74c3c" stroke-width="1"/>
+  <text x="250" y="54" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">Long context → Attention to risky query dilutes → MLP safety perception weakens → Safety fails</text>
+  <text x="250" y="68" font-family="Georgia, serif" font-size="9" fill="#c0392b" text-anchor="middle">Measured via safety-vector projection through attention &amp; MLP layers</text>
+
+  <!-- Solution boxes -->
+  <text x="10" y="92" font-family="Georgia, serif" font-size="10" fill="#2980b9" font-weight="bold">SALSA Solution</text>
+
+  <!-- SA-GSPO -->
+  <rect x="10" y="97" width="225" height="66" rx="4" fill="#ebf5fb" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="122" y="113" font-family="Georgia, serif" font-size="9" fill="#1a3a6e" font-weight="bold" text-anchor="middle">SA-GSPO</text>
+  <text x="122" y="126" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Safety-Aware Group-Sequence PO</text>
+  <text x="122" y="139" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">↳ rewards correct safety judgments</text>
+  <text x="122" y="152" font-family="Georgia, serif" font-size="8.5" fill="#2980b9" text-anchor="middle">Fixes: MLP safety-perception decline</text>
+
+  <!-- SS-OPSD -->
+  <rect x="265" y="97" width="225" height="66" rx="4" fill="#eaf4ee" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="377" y="113" font-family="Georgia, serif" font-size="9" fill="#1a4a28" font-weight="bold" text-anchor="middle">SS-OPSD</text>
+  <text x="377" y="126" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">Segment-Summary On-Policy SD</text>
+  <text x="377" y="139" font-family="Georgia, serif" font-size="8.5" fill="#444" text-anchor="middle">↳ distills risk-re-encoding summaries</text>
+  <text x="377" y="152" font-family="Georgia, serif" font-size="8.5" fill="#27ae60" text-anchor="middle">Fixes: attention-level risk dilution</text>
+
+  <!-- Plus connector -->
+  <text x="244" y="137" font-family="Georgia, serif" font-size="18" fill="#555" text-anchor="middle">+</text>
+
+  <!-- Result -->
+  <rect x="10" y="175" width="480" height="34" rx="4" fill="#f0fff4" stroke="#27ae60" stroke-width="1"/>
+  <text x="250" y="191" font-family="Georgia, serif" font-size="9.5" fill="#1a4a28" text-anchor="middle">Result: closes long-context vs. short-context safety gap; general capabilities preserved</text>
+  <text x="250" y="204" font-family="Georgia, serif" font-size="8.5" fill="#666" text-anchor="middle">Guan et al. (2026) · arXiv:2612.01078</text>
+</svg>

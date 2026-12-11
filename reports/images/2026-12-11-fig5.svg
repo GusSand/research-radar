@@ -1,0 +1,56 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="Figure 1: Charset-induced smuggling — three-layer mismatch in LLM pipelines">
+  <rect width="500" height="220" fill="#fff"/>
+  <text x="250" y="18" font-family="Georgia, serif" font-size="12" fill="#222" font-weight="bold" text-anchor="middle">Charset-Induced Smuggling: Three Processing Gaps</text>
+
+  <!-- Layer 1: Security Scanner -->
+  <rect x="20" y="30" width="140" height="50" rx="4" fill="#2ecc71" opacity="0.3" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="90" y="52" font-family="Georgia, serif" font-size="10" fill="#1a6e3c" text-anchor="middle" font-weight="bold">Security Scanner</text>
+  <text x="90" y="66" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">reads bytes as ASCII/UTF-8</text>
+  <text x="90" y="78" font-family="Georgia, serif" font-size="9" fill="#27ae60" text-anchor="middle">→ PASS (looks benign)</text>
+
+  <!-- Arrow -->
+  <line x1="160" y1="55" x2="195" y2="55" stroke="#888" stroke-width="1.5" marker-end="url(#arrowCS)"/>
+  <text x="177" y="49" font-family="Georgia, serif" font-size="8" fill="#c0392b" text-anchor="middle">GAP 1</text>
+
+  <!-- Layer 2: Pipeline Consumer -->
+  <rect x="195" y="30" width="140" height="50" rx="4" fill="#f39c12" opacity="0.3" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="265" y="52" font-family="Georgia, serif" font-size="10" fill="#a04000" text-anchor="middle" font-weight="bold">Pipeline Consumer</text>
+  <text x="265" y="66" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">re-encodes as UTF-16/GBK</text>
+  <text x="265" y="78" font-family="Georgia, serif" font-size="9" fill="#e67e22" text-anchor="middle">→ transforms payload</text>
+
+  <!-- Arrow -->
+  <line x1="335" y1="55" x2="370" y2="55" stroke="#888" stroke-width="1.5" marker-end="url(#arrowCS2)"/>
+  <text x="352" y="49" font-family="Georgia, serif" font-size="8" fill="#c0392b" text-anchor="middle">GAP 2</text>
+
+  <!-- Layer 3: LLM Decoder -->
+  <rect x="370" y="30" width="110" height="50" rx="4" fill="#c0392b" opacity="0.25" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="425" y="52" font-family="Georgia, serif" font-size="10" fill="#7b0000" text-anchor="middle" font-weight="bold">LLM Decoder</text>
+  <text x="425" y="66" font-family="Georgia, serif" font-size="9" fill="#444" text-anchor="middle">decodes to harmful</text>
+  <text x="425" y="78" font-family="Georgia, serif" font-size="9" fill="#c0392b" text-anchor="middle">instruction</text>
+
+  <!-- PoisonedChar three vectors -->
+  <rect x="20" y="100" width="460" height="70" rx="4" fill="#f9f9f9" stroke="#ccc" stroke-width="1"/>
+  <text x="250" y="118" font-family="Georgia, serif" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">PoisonedChar — Three Attack Vectors</text>
+  <rect x="30" y="126" width="130" height="34" rx="3" fill="#e8e8e8" stroke="#bbb" stroke-width="1"/>
+  <text x="95" y="140" font-family="Georgia, serif" font-size="9" fill="#333" text-anchor="middle" font-weight="bold">Keyword Stuffing</text>
+  <text x="95" y="152" font-family="Georgia, serif" font-size="8" fill="#666" text-anchor="middle">anchor retrieval rank</text>
+  <rect x="175" y="126" width="145" height="34" rx="3" fill="#e8e8e8" stroke="#bbb" stroke-width="1"/>
+  <text x="247" y="140" font-family="Georgia, serif" font-size="9" fill="#333" text-anchor="middle" font-weight="bold">Resource Exhaustion</text>
+  <text x="247" y="152" font-family="Georgia, serif" font-size="8" fill="#666" text-anchor="middle">bloat context window</text>
+  <rect x="335" y="126" width="135" height="34" rx="3" fill="#e8e8e8" stroke="#bbb" stroke-width="1"/>
+  <text x="402" y="140" font-family="Georgia, serif" font-size="9" fill="#333" text-anchor="middle" font-weight="bold">Unicode Manipulation</text>
+  <text x="402" y="152" font-family="Georgia, serif" font-size="8" fill="#666" text-anchor="middle">evade parsing</text>
+
+  <!-- Result -->
+  <rect x="20" y="180" width="460" height="28" rx="4" fill="#c0392b" opacity="0.15" stroke="#c0392b" stroke-width="1"/>
+  <text x="250" y="198" font-family="Georgia, serif" font-size="10" fill="#7b0000" text-anchor="middle">Result: &gt;80% evasion rate across 20+ systems, 13 charsets (UTF-16, GBK, …)</text>
+
+  <defs>
+    <marker id="arrowCS" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#888"/>
+    </marker>
+    <marker id="arrowCS2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#888"/>
+    </marker>
+  </defs>
+</svg>
