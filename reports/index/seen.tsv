@@ -1025,3 +1025,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.15364	2026-12-11	reports/daily/2026-12-11.md	1	DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
 2612.16786	2026-12-11	reports/daily/2026-12-11.md	1	CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models
 2612.17122	2026-12-11	reports/daily/2026-12-11.md	1	When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate
+2612.07106	2026-12-12	reports/daily/2026-12-12.md	1	ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics
+2612.15066	2026-12-12	reports/daily/2026-12-12.md	1	SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment
+2612.15592	2026-12-12	reports/daily/2026-12-12.md	1	Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection
+2612.15812	2026-12-12	reports/daily/2026-12-12.md	1	Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images
+2612.16134	2026-12-12	reports/daily/2026-12-12.md	1	SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents
+2612.16482	2026-12-12	reports/daily/2026-12-12.md	1	Causal Decomposition of Loyalty Expression and Concealment in Language Models
+2612.16837	2026-12-12	reports/daily/2026-12-12.md	1	Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design
+2612.16903	2026-12-12	reports/daily/2026-12-12.md	1	Probe Hygiene: Same Hidden States, Opposite Probe Conclusions
+2612.17119	2026-12-12	reports/daily/2026-12-12.md	1	CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping
+2612.17223	2026-12-12	reports/daily/2026-12-12.md	1	The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
