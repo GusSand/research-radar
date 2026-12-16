@@ -1053,3 +1053,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.22670	2026-12-15	reports/daily/2026-12-15.md	1	RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement
 2612.22788	2026-12-15	reports/daily/2026-12-15.md	1	Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya
 2612.22864	2026-12-15	reports/daily/2026-12-15.md	1	Interpretability (Propositional and Mechanistic) Needs Behavior
+2612.21403	2026-12-16	reports/daily/2026-12-16.md	1	Efficient Reward Manipulation Attacks against GRPO under RLVR
+2612.23293	2026-12-16	reports/daily/2026-12-16.md	1	SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery
+2612.23339	2026-12-16	reports/daily/2026-12-16.md	1	Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games
+2612.23707	2026-12-16	reports/daily/2026-12-16.md	1	Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety
+2612.23802	2026-12-16	reports/daily/2026-12-16.md	1	NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails
+2612.23993	2026-12-16	reports/daily/2026-12-16.md	1	Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy
+2612.24033	2026-12-16	reports/daily/2026-12-16.md	1	Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry
+2612.24307	2026-12-16	reports/daily/2026-12-16.md	1	SIEVE: Scalable Interpretability & EValuation Engine
+2612.25035	2026-12-16	reports/daily/2026-12-16.md	1	Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
+2612.25066	2026-12-16	reports/daily/2026-12-16.md	1	From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics
