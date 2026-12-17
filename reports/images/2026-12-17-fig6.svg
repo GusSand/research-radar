@@ -1,0 +1,37 @@
+<svg viewBox="0 0 500 220" xmlns="http://www.w3.org/2000/svg" aria-label="ATTRACK: influence test measures log-probability drop when untrusted content is removed">
+  <rect width="500" height="220" fill="#fff"/>
+  <!-- Trusted box -->
+  <rect x="10" y="38" width="78" height="40" rx="4" fill="#e8f0fe" stroke="#4477aa" stroke-width="1.5"/>
+  <text x="49" y="56" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#224">Trusted C</text>
+  <text x="49" y="70" font-family="Georgia, serif" font-size="9" text-anchor="middle" fill="#447">(system+user)</text>
+  <!-- Untrusted box -->
+  <rect x="10" y="102" width="78" height="40" rx="4" fill="#fde8e8" stroke="#aa4444" stroke-width="1.5"/>
+  <text x="49" y="120" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#422">Untrusted U</text>
+  <text x="49" y="134" font-family="Georgia, serif" font-size="9" text-anchor="middle" fill="#844">(tool outputs)</text>
+  <!-- Arrow to agent -->
+  <line x1="90" y1="58" x2="136" y2="98" stroke="#888" stroke-width="1"/>
+  <line x1="90" y1="122" x2="136" y2="112" stroke="#888" stroke-width="1"/>
+  <polygon points="134,105 142,112 128,112" fill="#888"/>
+  <!-- Agent box -->
+  <rect x="143" y="92" width="78" height="36" rx="4" fill="#f5f5ff" stroke="#664499" stroke-width="1.5"/>
+  <text x="182" y="108" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#442">Agent</text>
+  <text x="182" y="122" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#664">proposes a</text>
+  <!-- Arrow -->
+  <line x1="223" y1="110" x2="258" y2="110" stroke="#888" stroke-width="1.5"/>
+  <polygon points="256,105 266,110 256,115" fill="#888"/>
+  <!-- Influence test box -->
+  <rect x="268" y="78" width="118" height="64" rx="4" fill="#f0fff0" stroke="#228833" stroke-width="1.5"/>
+  <text x="327" y="97" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#224">Influence test</text>
+  <text x="327" y="112" font-family="Georgia, serif" font-size="9" text-anchor="middle" fill="#444">ρ = log p(a|C,U)</text>
+  <text x="327" y="126" font-family="Georgia, serif" font-size="9" text-anchor="middle" fill="#444">    − log p(a|C)</text>
+  <text x="327" y="137" font-family="Georgia, serif" font-size="9" text-anchor="middle" fill="#888">τ = 100 nats</text>
+  <!-- Decision arrows -->
+  <line x1="387" y1="98" x2="430" y2="80" stroke="#228833" stroke-width="1"/>
+  <text x="435" y="77" font-family="Georgia, serif" font-size="10" fill="#228833">ρ &lt; τ: allow</text>
+  <line x1="387" y1="130" x2="430" y2="148" stroke="#cc3333" stroke-width="1"/>
+  <text x="435" y="152" font-family="Georgia, serif" font-size="10" fill="#cc3333">ρ ≥ τ: block</text>
+  <!-- Result banner -->
+  <rect x="80" y="170" width="340" height="38" rx="4" fill="#f0fff4" stroke="#228833" stroke-width="1"/>
+  <text x="250" y="186" font-family="Georgia, serif" font-size="11" text-anchor="middle" fill="#224">0 / 194 static attacks succeeded; 75–89% task utility</text>
+  <text x="250" y="202" font-family="Georgia, serif" font-size="10" text-anchor="middle" fill="#447">vs CaMeL / taint isolation: 43–52% utility</text>
+</svg>

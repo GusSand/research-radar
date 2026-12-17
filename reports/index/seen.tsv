@@ -1063,3 +1063,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.24307	2026-12-16	reports/daily/2026-12-16.md	1	SIEVE: Scalable Interpretability & EValuation Engine
 2612.25035	2026-12-16	reports/daily/2026-12-16.md	1	Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning
 2612.25066	2026-12-16	reports/daily/2026-12-16.md	1	From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics
+2612.25451	2026-12-17	reports/daily/2026-12-17.md	1	ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security
+2612.25579	2026-12-17	reports/daily/2026-12-17.md	1	SafeServe: Securing LLM Agents via Introspective Serving
+2612.25743	2026-12-17	reports/daily/2026-12-17.md	1	Numeral Base Determines the Fourier Features of Language Models
+2612.25873	2026-12-17	reports/daily/2026-12-17.md	1	Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents
+2612.26080	2026-12-17	reports/daily/2026-12-17.md	1	Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems
+2612.26127	2026-12-17	reports/daily/2026-12-17.md	1	Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents
+2612.26854	2026-12-17	reports/daily/2026-12-17.md	1	Malicious Thoughts: Compiling Malware into Language Models without Training
+2612.26858	2026-12-17	reports/daily/2026-12-17.md	1	Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents
+2612.26922	2026-12-17	reports/daily/2026-12-17.md	1	On Second Thought: Refusal Recovery in Looped Language Models
+2612.27214	2026-12-17	reports/daily/2026-12-17.md	1	Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
