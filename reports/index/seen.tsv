@@ -1073,3 +1073,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.26858	2026-12-17	reports/daily/2026-12-17.md	1	Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents
 2612.26922	2026-12-17	reports/daily/2026-12-17.md	1	On Second Thought: Refusal Recovery in Looped Language Models
 2612.27214	2026-12-17	reports/daily/2026-12-17.md	1	Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+2612.21216	2026-12-18	reports/daily/2026-12-18.md	1	Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs
+2612.23265	2026-12-18	reports/daily/2026-12-18.md	1	When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols
+2612.26947	2026-12-18	reports/daily/2026-12-18.md	1	Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents
+2612.27328	2026-12-18	reports/daily/2026-12-18.md	1	Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior
+2612.27494	2026-12-18	reports/daily/2026-12-18.md	1	Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP
+2612.28526	2026-12-18	reports/daily/2026-12-18.md	1	Interpretable backdoor detection using sparse concept representations
+2612.29076	2026-12-18	reports/daily/2026-12-18.md	1	Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection
+2612.29325	2026-12-18	reports/daily/2026-12-18.md	1	Negotiation-Based Attacks on Language Model Agents
+2612.29341	2026-12-18	reports/daily/2026-12-18.md	1	To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+2612.29399	2026-12-18	reports/daily/2026-12-18.md	1	CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
