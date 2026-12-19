@@ -1083,3 +1083,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.29325	2026-12-18	reports/daily/2026-12-18.md	1	Negotiation-Based Attacks on Language Model Agents
 2612.29341	2026-12-18	reports/daily/2026-12-18.md	1	To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
 2612.29399	2026-12-18	reports/daily/2026-12-18.md	1	CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+2612.17952	2026-12-19	reports/daily/2026-12-19.md	1	TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection
+2612.18611	2026-12-19	reports/daily/2026-12-19.md	1	No Words Needed: Automated Semantic Prompt Injection via Text-Free Images
+2612.19281	2026-12-19	reports/daily/2026-12-19.md	1	SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)
+2612.28020	2026-12-19	reports/daily/2026-12-19.md	1	Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents
+2612.28030	2026-12-19	reports/daily/2026-12-19.md	1	AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking
+2612.28163	2026-12-19	reports/daily/2026-12-19.md	1	BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge
+2612.28783	2026-12-19	reports/daily/2026-12-19.md	1	Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs
+2612.29034	2026-12-19	reports/daily/2026-12-19.md	1	Usersonas: How Language Models Hold and Use Information About the User
+2612.29203	2026-12-19	reports/daily/2026-12-19.md	1	Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets
+2612.29416	2026-12-19	reports/daily/2026-12-19.md	1	Executable annotations of SAE features
