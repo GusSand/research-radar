@@ -1093,3 +1093,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.29034	2026-12-19	reports/daily/2026-12-19.md	1	Usersonas: How Language Models Hold and Use Information About the User
 2612.29203	2026-12-19	reports/daily/2026-12-19.md	1	Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets
 2612.29416	2026-12-19	reports/daily/2026-12-19.md	1	Executable annotations of SAE features
+2612.25601	2026-12-20	reports/daily/2026-12-20.md	1	AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents
+2612.25747	2026-12-20	reports/daily/2026-12-20.md	1	Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment
+2612.27093	2026-12-20	reports/daily/2026-12-20.md	1	When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI
+2612.27847	2026-12-20	reports/daily/2026-12-20.md	1	Difficulty-Aware Inference-Time Steering for Large Language Models
+2612.27877	2026-12-20	reports/daily/2026-12-20.md	1	CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks
+2612.28206	2026-12-20	reports/daily/2026-12-20.md	1	Identifiable but Not Followed: History-Based Source Reliance in LLM Agents
+2612.28362	2026-12-20	reports/daily/2026-12-20.md	1	Hidden Malicious Behaviors in Intent-to-Transaction Agents
+2612.28569	2026-12-20	reports/daily/2026-12-20.md	1	CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents
+2612.28778	2026-12-20	reports/daily/2026-12-20.md	1	Weights Aren't Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors
+2612.29300	2026-12-20	reports/daily/2026-12-20.md	1	Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden
