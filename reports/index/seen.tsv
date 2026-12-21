@@ -1043,10 +1043,10 @@ arxiv_id	first_date	first_file	appearances	title
 2612.16892	2026-12-13	reports/daily/2026-12-13.md	1	MemCtrl: Do Users Have Control Over Their Agent's Memory?
 2612.17100	2026-12-13	reports/daily/2026-12-13.md	1	Predictive Dual Ascent for Safe Reinforcement Learning
 2612.17230	2026-12-13	reports/daily/2026-12-13.md	1	Weight Space Misfolding
-2612.08322	2026-12-15	reports/daily/2026-12-15.md	1	Benchmarking Exploration Hacking Propensity in Frontier LLMs
-2612.19345	2026-12-15	reports/daily/2026-12-15.md	1	Automating Auditing Games of Sandbagging
+2612.08322	2026-12-15	reports/daily/2026-12-15.md	2	Benchmarking Exploration Hacking Propensity in Frontier LLMs
+2612.19345	2026-12-15	reports/daily/2026-12-15.md	2	Automating Auditing Games of Sandbagging
 2612.20402	2026-12-15	reports/daily/2026-12-15.md	1	CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set
-2612.21710	2026-12-15	reports/daily/2026-12-15.md	1	Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs
+2612.21710	2026-12-15	reports/daily/2026-12-15.md	2	Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs
 2612.21905	2026-12-15	reports/daily/2026-12-15.md	1	From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems
 2612.22175	2026-12-15	reports/daily/2026-12-15.md	1	Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls
 2612.22423	2026-12-15	reports/daily/2026-12-15.md	1	Gradient-Guided Smoothing for LLM Safety Defense
@@ -1056,7 +1056,7 @@ arxiv_id	first_date	first_file	appearances	title
 2612.21403	2026-12-16	reports/daily/2026-12-16.md	1	Efficient Reward Manipulation Attacks against GRPO under RLVR
 2612.23293	2026-12-16	reports/daily/2026-12-16.md	1	SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery
 2612.23339	2026-12-16	reports/daily/2026-12-16.md	1	Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games
-2612.23707	2026-12-16	reports/daily/2026-12-16.md	1	Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety
+2612.23707	2026-12-16	reports/daily/2026-12-16.md	2	Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety
 2612.23802	2026-12-16	reports/daily/2026-12-16.md	1	NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails
 2612.23993	2026-12-16	reports/daily/2026-12-16.md	1	Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy
 2612.24033	2026-12-16	reports/daily/2026-12-16.md	1	Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry
@@ -1066,23 +1066,23 @@ arxiv_id	first_date	first_file	appearances	title
 2612.25451	2026-12-17	reports/daily/2026-12-17.md	1	ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security
 2612.25579	2026-12-17	reports/daily/2026-12-17.md	1	SafeServe: Securing LLM Agents via Introspective Serving
 2612.25743	2026-12-17	reports/daily/2026-12-17.md	1	Numeral Base Determines the Fourier Features of Language Models
-2612.25873	2026-12-17	reports/daily/2026-12-17.md	1	Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents
-2612.26080	2026-12-17	reports/daily/2026-12-17.md	1	Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems
+2612.25873	2026-12-17	reports/daily/2026-12-17.md	2	Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents
+2612.26080	2026-12-17	reports/daily/2026-12-17.md	2	Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems
 2612.26127	2026-12-17	reports/daily/2026-12-17.md	1	Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents
 2612.26854	2026-12-17	reports/daily/2026-12-17.md	1	Malicious Thoughts: Compiling Malware into Language Models without Training
-2612.26858	2026-12-17	reports/daily/2026-12-17.md	1	Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents
+2612.26858	2026-12-17	reports/daily/2026-12-17.md	2	Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents
 2612.26922	2026-12-17	reports/daily/2026-12-17.md	1	On Second Thought: Refusal Recovery in Looped Language Models
-2612.27214	2026-12-17	reports/daily/2026-12-17.md	1	Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+2612.27214	2026-12-17	reports/daily/2026-12-17.md	2	Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
 2612.21216	2026-12-18	reports/daily/2026-12-18.md	1	Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs
-2612.23265	2026-12-18	reports/daily/2026-12-18.md	1	When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols
+2612.23265	2026-12-18	reports/daily/2026-12-18.md	2	When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols
 2612.26947	2026-12-18	reports/daily/2026-12-18.md	1	Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents
 2612.27328	2026-12-18	reports/daily/2026-12-18.md	1	Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior
 2612.27494	2026-12-18	reports/daily/2026-12-18.md	1	Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP
 2612.28526	2026-12-18	reports/daily/2026-12-18.md	1	Interpretable backdoor detection using sparse concept representations
-2612.29076	2026-12-18	reports/daily/2026-12-18.md	1	Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection
+2612.29076	2026-12-18	reports/daily/2026-12-18.md	2	Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection
 2612.29325	2026-12-18	reports/daily/2026-12-18.md	1	Negotiation-Based Attacks on Language Model Agents
-2612.29341	2026-12-18	reports/daily/2026-12-18.md	1	To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
-2612.29399	2026-12-18	reports/daily/2026-12-18.md	1	CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+2612.29341	2026-12-18	reports/daily/2026-12-18.md	2	To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+2612.29399	2026-12-18	reports/daily/2026-12-18.md	2	CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
 2612.17952	2026-12-19	reports/daily/2026-12-19.md	1	TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection
 2612.18611	2026-12-19	reports/daily/2026-12-19.md	1	No Words Needed: Automated Semantic Prompt Injection via Text-Free Images
 2612.19281	2026-12-19	reports/daily/2026-12-19.md	1	SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)
@@ -1094,12 +1094,12 @@ arxiv_id	first_date	first_file	appearances	title
 2612.29203	2026-12-19	reports/daily/2026-12-19.md	1	Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets
 2612.29416	2026-12-19	reports/daily/2026-12-19.md	1	Executable annotations of SAE features
 2612.25601	2026-12-20	reports/daily/2026-12-20.md	1	AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents
-2612.25747	2026-12-20	reports/daily/2026-12-20.md	1	Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment
+2612.25747	2026-12-20	reports/daily/2026-12-20.md	2	Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment
 2612.27093	2026-12-20	reports/daily/2026-12-20.md	1	When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI
 2612.27847	2026-12-20	reports/daily/2026-12-20.md	1	Difficulty-Aware Inference-Time Steering for Large Language Models
 2612.27877	2026-12-20	reports/daily/2026-12-20.md	1	CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks
 2612.28206	2026-12-20	reports/daily/2026-12-20.md	1	Identifiable but Not Followed: History-Based Source Reliance in LLM Agents
 2612.28362	2026-12-20	reports/daily/2026-12-20.md	1	Hidden Malicious Behaviors in Intent-to-Transaction Agents
 2612.28569	2026-12-20	reports/daily/2026-12-20.md	1	CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents
-2612.28778	2026-12-20	reports/daily/2026-12-20.md	1	Weights Aren't Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors
+2612.28778	2026-12-20	reports/daily/2026-12-20.md	2	Weights Aren't Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors
 2612.29300	2026-12-20	reports/daily/2026-12-20.md	1	Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden
