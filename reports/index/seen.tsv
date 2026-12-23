@@ -1113,3 +1113,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.32756	2026-12-22	reports/daily/2026-12-22.md	1	When Safety Rules Go Public: Evaluating and Hardening Compositional Activation Monitors (TopicGuard)
 2612.33654	2026-12-22	reports/daily/2026-12-22.md	1	Affine Concept Fields: A Unified Framework for Activation Steering
 2612.33835	2026-12-22	reports/daily/2026-12-22.md	1	CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models
+2612.29802	2026-12-23	reports/daily/2026-12-23.md	1	Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal
+2612.29954	2026-12-23	reports/daily/2026-12-23.md	1	Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge
+2612.30148	2026-12-23	reports/daily/2026-12-23.md	1	Scalable Search Heuristics for Inoculation Prompting
+2612.30191	2026-12-23	reports/daily/2026-12-23.md	1	AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases
+2612.30946	2026-12-23	reports/daily/2026-12-23.md	1	CoTWatch: Activation Oracles as Chain-of-Thought Monitors
+2612.33995	2026-12-23	reports/daily/2026-12-23.md	1	Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels
+2612.34443	2026-12-23	reports/daily/2026-12-23.md	1	Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models
+2612.35224	2026-12-23	reports/daily/2026-12-23.md	1	Monitoring Reward Hacking in Preference Training and Coding RL
+2612.37432	2026-12-23	reports/daily/2026-12-23.md	1	Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?
+2612.37493	2026-12-23	reports/daily/2026-12-23.md	1	Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment
