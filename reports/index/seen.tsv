@@ -1123,3 +1123,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.35224	2026-12-23	reports/daily/2026-12-23.md	1	Monitoring Reward Hacking in Preference Training and Coding RL
 2612.37432	2026-12-23	reports/daily/2026-12-23.md	1	Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?
 2612.37493	2026-12-23	reports/daily/2026-12-23.md	1	Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment
+2612.37479	2026-12-24	reports/daily/2026-12-24.md	1	Nonmonotone Scaling of Best-of-N under Reward Misalignment
+2612.37502	2026-12-24	reports/daily/2026-12-24.md	1	Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents
+2612.37759	2026-12-24	reports/daily/2026-12-24.md	1	Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks
+2612.37840	2026-12-24	reports/daily/2026-12-24.md	1	The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs
+2612.37946	2026-12-24	reports/daily/2026-12-24.md	1	Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems
+2612.38087	2026-12-24	reports/daily/2026-12-24.md	1	Self-Distillation for Multi-Objective Alignment
+2612.38785	2026-12-24	reports/daily/2026-12-24.md	1	Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models
+2612.38902	2026-12-24	reports/daily/2026-12-24.md	1	Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks
+2612.39056	2026-12-24	reports/daily/2026-12-24.md	1	Shutdownable Agents through Length-Neutral Policy Optimization
+2612.39625	2026-12-24	reports/daily/2026-12-24.md	1	Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence
