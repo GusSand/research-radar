@@ -1143,3 +1143,13 @@ arxiv_id	first_date	first_file	appearances	title
 2612.40619	2026-12-25	reports/daily/2026-12-25.md	1	From Security to Safety: Towards Non-Adversarial Risks of AI Agents
 2612.40708	2026-12-25	reports/daily/2026-12-25.md	1	Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked
 2612.40924	2026-12-25	reports/daily/2026-12-25.md	1	Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents
+2612.39883	2026-12-26	reports/daily/2026-12-26.md	1	Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems
+2612.39894	2026-12-26	reports/daily/2026-12-26.md	1	Human Preferences of Sycophantic Behavior in Language Models
+2612.40022	2026-12-26	reports/daily/2026-12-26.md	1	Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes
+2612.40127	2026-12-26	reports/daily/2026-12-26.md	1	When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains
+2612.40244	2026-12-26	reports/daily/2026-12-26.md	1	Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs
+2612.40318	2026-12-26	reports/daily/2026-12-26.md	1	Data-Centric Reward Model Debiasing via Annotation Auditing
+2612.40629	2026-12-26	reports/daily/2026-12-26.md	1	Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory
+2612.41217	2026-12-26	reports/daily/2026-12-26.md	1	What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents
+2612.41397	2026-12-26	reports/daily/2026-12-26.md	1	Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+2612.41450	2026-12-26	reports/daily/2026-12-26.md	1	RSIBench: Can AI Agents Improve Their Own Harnesses?
